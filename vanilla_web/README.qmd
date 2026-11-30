@@ -1,0 +1,8 @@
+<!--
+quarto render README.qmd --to html
+-->
+
+# 1 Hello Vanilla Web
+## 1.1 What Vanilla Web is not
+
+## 1.2 What Vanilla Web is
