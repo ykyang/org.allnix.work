@@ -4,5 +4,77 @@ quarto render README.qmd --to html
 
 # 1 Hello Vanilla Web
 ## 1.1 What Vanilla Web is not
-
 ## 1.2 What Vanilla Web is
+## 1.3 How it works
+## 1.4 Remembering our goals
+## 1.5 Using Vanilla Web
+### 1.5.1 Mixing Vanilla with libraries
+## 1.6 Enhancing your skills
+## 1.7 Characteristics
+## 1.8 Challenges
+## 1.9 Summary TODO
+# 2 Understanding the web platform
+## 2.1 Building blocks
+### 2.1.1 Rendering engines
+
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip title="Section"  collapse="false"}
+* The browser, `p. 17`
+* Agentic browsers, `p. 17`
+* Installed webapps (PWAs), `p. 17`
+* App stores, `p. 19`
+* Native in-app browsers, `p. 19`
+* Web views and custom in-app browsers, `p. 20`
+* Super apps and MCP apps, `p. 22`
+::::
+
+### 2.1.2 Network protocols
+
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip title="Section" collapse="false"}
+* Definitions of URL, `p. 23`
+* HTTP, `p. 24`
+* Websockets,`p. 25`
+* WebRTC, `p. 26`
+* Other protocols and standards, `p. 26`
+    * WebTransport, WebBluetooth, WebUSB, WebSerial, WebShare, WebShareTarget, MCP
+
+**Example 1** `p. 23`
+
+Decomposition of `https://firt.dev/notes/pwa#android`
+
+* Protocol: `HTTPS`
+* Host: `firt.dev`
+* Port: `443`
+* Origin: `https://firt.dev:443`
+* Path: `/notes/pwa`
+* Hash: `android`
+* Query:
+* Text Fragment:
+* Scope: `https://firt.dev:443/notes/pwa`
+
+**Example 2** `p. 23`
+
+Decomposition of `http://localhost:8080/webapp?section-3#:~:text=:price`
+
+* Protocol: `HTTP`
+* Host: `localhost`
+* Port: `8080`
+* Origin: `http://localhost:8080`
+* Path: `/webapp`
+* Hash:
+* Query: `section-3`
+* Text Fragment: `:price`
+* Scope: `http://localhost:8080/webapp`
+
+::::
+
+### 2.1.3 Web security
