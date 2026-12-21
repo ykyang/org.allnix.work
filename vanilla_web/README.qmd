@@ -22,7 +22,7 @@ quarto render README.qmd --to html
 DO NOT REMOVE
 :::
 -->
-::::{.callout-tip title="Section"  collapse="false"}
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
 * The browser, `p. 17`
 * Agentic browsers, `p. 17`
 * Installed webapps (PWAs), `p. 17`
@@ -39,7 +39,7 @@ DO NOT REMOVE
 DO NOT REMOVE
 :::
 -->
-::::{.callout-tip title="Section" collapse="false"}
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
 * Definitions of URL, `p. 23`
 * HTTP, `p. 24`
 * Websockets,`p. 25`
@@ -78,3 +78,53 @@ Decomposition of `http://localhost:8080/webapp?section-3#:~:text=:price`
 ::::
 
 ### 2.1.3 Web security
+Same-Origin Policy (SOP), CORS (Cross-Origin Resource Sharing),
+CSP (Content Security Policy), Secure Contexts, Trusted Types
+
+### 2.1.4 Application architecture
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
+* Navigation model, `p. 29`: MPA (multi-page application), SPA (single-page application)
+* Rendering models, `p. 30`: Static site, SSG (Static Site Generation), SSR (Server-Side Rendering)
+CSR (Client-Side Rendering), Universal Rendering, ISR (Incremental Static Regeneration),
+Islands Architecture
+* User interface engine, `p. 34`: HTML, CSS, JavaScript, 2D Canvas, 3D Canvas, eXtended Reality
+::::
+
+### 2.1.5 HTML, CSS, and JavaScript
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
+* Webassembly, `p. 35`: **Wasm** that runs C at near-native performance.
+::::
+
+## 2.2 Design patterns
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
+RWD (Responsive Web Design), AD (Adaptive Design), PE (Progressive Enhancement),
+Web Components, PWA (Progressive Web Apps)
+::::
+
+### 2.2.1 Web APIs
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip icon="false" title="🌱"  collapse="false"}
+* Stable vs. experimental
+* Baseline project
+::::
+
+### 2.3
