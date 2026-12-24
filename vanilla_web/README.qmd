@@ -127,4 +127,57 @@ DO NOT REMOVE
 * Baseline project
 ::::
 
-### 2.3
+## 2.3 The power of Vanilla Web
+### 2.3.1 Web performance
+
+* Web vitals, `p. 42`: LCP, INP, CLS
+
+### 2.3.2 Accessibility
+### 2.3.3 Distribution
+### 2.3.4 Discardability
+
+## 2.4 Modern web apps
+### 2.4.1 Installability
+### 2.4.2 Offline support
+
+Service Workers
+
+### 2.4.3 Data storage
+### 2.4.4 Internationalization
+### 2.4.5 Capabilities API
+### 2.4.6 Client-side AI
+
+## 2.5 Developer experience
+<!--
+:::
+DO NOT REMOVE
+:::
+-->
+::::{.callout-tip title="Tools" icon="false" title="🌱"  collapse="false"}
+* ESLint
+* Prettier
+* Lighthouse CI
+* Axe Core
+* WebHint
+* Playwright
+* GitHub Actions
+::::
+
+### 2.5.1 Simple and more secure organization
+### 2.5.2 Interoperability with libraries and frameworks
+### 2.5.3 Cost reduction
+
+# 3 The user interface
+## 3.1 Defining our user interface
+## 3.2 The ultimate responsive design
+
+SEO, GEO, `p. 60`
+
+## 3.3 Web metadata
+### 3.3.1 Title
+`listing_3.1.1_1.html`
+### 3.3.2 Web app manifest
+### 3.3.3 Icons
+### 3.3.4 Theme color
+### 3.3.5 Viewport definition
+### 3.3.6 Semantic metadata
